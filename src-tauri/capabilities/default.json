@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Only the packaged GoodOMen window may use the minimal core window controls.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
