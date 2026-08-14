@@ -15,11 +15,14 @@ If you think your work is prone to nazar, or that promotion is being held hostag
 - A carefully labelled, inclusive charm collection starter set.
 - A locked-down desktop shell with no network requests, accounts, analytics, filesystem access, or remote code.
 
-## Install it on Windows: no developer tools needed
+## How to Download and Install (For Windows)
 
-### Easiest path: use a release installer
-
-When the repository has a release, download `GoodOMen_*_x64-setup.exe` from its **Releases** page and run it. The installer includes the finished application; people who install it do **not** need Node.js, Rust, an editor, or any command-line setup. It uses current-user mode and does not require administrator access.
+1. Go to the [Releases page](../../releases/latest) on this GitHub repository.
+2. Under the **Assets** section, click on the file named `GoodOMen_0.1.0_x64-setup.exe` (the version number may vary) to download it.
+3. Once downloaded, double-click the `.exe` file to start the installer. 
+4. **Note:** Because this is an indie open-source app without an enterprise certificate, Windows Defender SmartScreen might show a blue warning screen saying "Windows protected your PC". If this happens, click **More info** and then click **Run anyway**.
+5. Follow the quick installer steps. It installs safely to your current user account and does **not** require administrator access.
+6. Launch **GoodOMen** from your Start menu and place your charm on your desktop!
 
 ### For contributors only: build it yourself
 
